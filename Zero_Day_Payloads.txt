@@ -1,0 +1,5 @@
+# 🧠 AI Mutated Payloads for WAF Bypass (API)
+> **Goal**: Generate 'Zero-Day-ish' payloads that don't exist in public databases.
+
+{"__proto__": {"admin": true}} // Prototype pollution mutation
+query { __schema { types { name } } } // Introspection query with obfuscated whitespace

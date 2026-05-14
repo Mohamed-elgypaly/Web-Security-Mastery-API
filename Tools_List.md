@@ -1,0 +1,201 @@
+# Automated Tools & Scripts for API
+
+- onibaba
+- lamija
+- 12345q
+- alfredo
+- "$schema": "http://json-schema.org/draft-04/schema#",
+- zxcvbnm
+- ghbphfrfyutk
+- cf123321
+- 5X7wh4ccuN
+- badira56
+- PERU
+- 3COM	CellPlex	7000	Telnet	root	(none)	Admin
+- - ✅ NUCLEI_OPTIMIZATION.md created
+- password123
+- pillano
+- Jaguar890
+- gunner
+- foka1995
+- !ab#cd$
+- 123456
+- wisinyandel
+- 2aedfa3da95515c718209b551dbf149f
+- andres
+- barbara
+- 4YLtOoz434
+- 1zwS1y5dxB
+- newmember
+- aleksandar
+- gulf
+- info
+- 1qaz
+- khaled
+- sanducu
+- ximena2112
+- P030710P$%454Op
+- 123123sa
+- N0=Acc3ss
+- qwerty1977
+- - ✅ Still supports custom commands for comprehensive scans
+- j
+- slovenija
+- magga
+- sevanam
+- 111181
+- inflames
+- strelok3501
+- Kirill1990
+- Madafaka11
+- munashe
+- 251uxvkWwU
+- 1234554321
+- jordan
+- qqttrwwryrrryw
+- parol111
+- jaguar123456
+- 4145muharibesi
+- nacional
+- cambridgeZX3D56
+- dk3000fl
+- susana
+- klemen
+- schummi
+- biblioteca
+- 6200
+- l29200309
+- ceyhun123
+- nuked
+- silvana
+- a
+- wilson
+- 123
+- asd123
+- jorge
+- miralem
+- wsh37XZ819
+- west04
+- lucky
+- vaiildmr1
+- isa362865
+- bananas
+- vicente
+- am2meDC792
+- 3COM	cellplex	7000	Telnet	admin	admin	Admin
+- 3COM	Wireless AP	ANY	Multi	admin	comcomcom	Admin	Works on all 3COM wireless APs
+- fidaputa
+- vladimir
+- 3COM	superstack II	1100/3300	Console	3comcso	RIP000	initialize	resets all pws to defaults
+- 123456a
+- lorena
+- 17021990
+- 5ttf4t5w
+- vfvf123
+- 19940224vova
+- aelara
+- Mercedes123
+- montgom2409
+- michael
+- internet1
+- airborne
+- - ✅ No more 15-minute timeouts
+- chooti123
+- 75npzvmq
+- 123azerty
+- pepper
+- admin000
+- 11223344
+- ut3Wgr58wE
+- cyprus
+- commercial
+- marius
+- jorgito
+- teamomucho
+- "info": { "$ref": "infoObject.json#" },
+- 1234qwer
+- 01oct1980
+- - ✅ More concurrency (20 instead of 10)
+- 55555
+- george
+- octoberdaniel12
+- Multi	n/a	(none)	Admin
+- caracas
+- asdfjkl
+- nelsonyana
+- sharingan
+- mohamed
+- 12345qwert
+- harare2014
+- 1
+- welcome
+- 123456Kk
+- 14105
+- ahmed
+- maputomz
+- - ✅ Updated preset commands
+- c4qtd6q4XN
+- mafe1998
+- 8vk35ziEjW
+- mercedes
+- 4haB3fgz9R
+- 753951
+- tama5nu6ED
+- stefan
+- 1v7upjw3nt
+- zimbabwe
+- cqb7mcW714
+- javier
+- apple
+- shadow
+- marko
+- siggi
+- 12qw23we
+- 0BQepL8339
+- mustang
+- dvaajm17
+- fotoomega000
+- "required": [ "swaggerVersion", "apis" ],
+- 15794
+- 2wwerty1
+- lilja
+- m2g7U6O397
+- 2008-03-14
+- 28Gkk7gnlE
+- cancel
+- solrac
+- sousou
+- pettis
+- superarray
+- - ✅ Higher rate limit (100 instead of 50)
+- 123odidol
+- f?line
+- - Scan time: 2-5 minutes (estimated)
+- poiuy
+- apollon
+- temp
+- airforce
+- 3COM	Switch	3300XM	Multi	admin	admin	Admin
+- c3poJAMw
+- dallas7
+- lalapo12Q
+- sanjeewa
+- 3c462b68
+- 951753
+- jesucristo
+- Ecuador
+- 123321
+- fret24
+- password
+- jose
+- 3230048
+- 11981498
+- 8wwH19duyJ
+- 3123413nn
+- TWk0MU1EWX
+- marios
+- 3COM	OfficeConnect 812 ADSL
+- monkey
+- 00000000
+- venezuela
+- newpass
