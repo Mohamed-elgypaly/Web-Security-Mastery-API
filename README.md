@@ -1,23 +1,15 @@
-# Web Security Mastery: API
+# API Security Audit Checklist & Go Defensive Middleware
 
-## 📖 Description
-An exhaustive, auto-generated master guide for API vulnerabilities, compiled from top-tier GitHub repositories (2024-2026).
+Practical OWASP API Top 10 audit notes paired with a zero-dependency Go `net/http` defensive middleware (`apisec`) covering Content-Type enforcement, body-size limits, GraphQL introspection blocking, and mass-assignment rejection (`DisallowUnknownFields`).
 
-## 🗺️ Learning Path
-1. Read `Roadmap.md` for methodology.
-2. Review `Tools_List.md` for automation.
-3. Test using `Payloads.json`.
+## Included Components
+- `api_guard.go` & `api_guard_test.go` — Standard-library Go HTTP middleware & strict JSON decoder mitigating mass assignment (`API3:2023`), unrestricted resource payloads (`API4:2023`), and exposed GraphQL introspection (`API8:2023`).
+- `Hunting_Checklist.md` — Field checklist for auditing REST, GraphQL, and WebSocket APIs (BOLA/IDOR, BFLA, broken token revocation, and mass assignment).
+- `Tools_List.md` & `Roadmap.md` — Reference tooling and study sequence.
 
-## 🚀 Advanced Techniques
-*(Generated from synthesized raw data)*
-Check the integrated roadmap for deep dives into modern bypasses.
+## Verify Locally
 
-## ⚙️ How to Use
-Clone this repository and integrate the payloads into your automation pipelines (e.g., Nuclei, Burp Suite).
-
-## 🤝 Contribution
-This repo is autonomously maintained. 
-
----
-### 🇸🇦 خلاصة بالعربية (Arabic Summary)
-خلاصة لأهم ثغرات واجهات برمجة التطبيقات API وطرق اختبارها.
+```bash
+go vet ./...
+go test -race -v ./...
+```

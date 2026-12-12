@@ -1,17 +1,19 @@
-# 📝 Step-by-Step API Hunting Checklist
-*Autonomously synthesized from global research nodes.*
+# API Security Assessment Checklist (OWASP API Top 10)
 
-## 🔍 Phase 1: Identification
-- [ ] Identify all input vectors (URL params, headers, JSON body).
-- [ ] Map out the reflection points in the application response.
-- [ ] Check for 'hidden' parameters using fuzzed wordlists.
+## 1. Object & Function-Level Authorization (`API1` / `API5`)
+- [ ] Test every `/resources/{id}` and nested sub-resource across two distinct low-privilege tokens (`User A` vs `User B`).
+- [ ] Test administrative actions (`POST`, `PUT`, `DELETE`, role-assignment endpoints) using standard user tokens and unauthenticated requests.
+- [ ] Check UUID/numeric ID predictability and batch endpoints (`POST /bulk`, GraphQL aliases) for partial authorization bypass.
 
-## 🧪 Phase 2: Probing & Fuzzing
-- [ ] Inject basic polyglots to detect filtering logic.
-- [ ] Analyze behavior variations (time delays, status codes, content length).
-- [ ] Cross-reference results with the `Payloads.json` in this repository.
+## 2. Authentication, OAuth2 & Session Lifecycle (`API2`)
+- [ ] Verify logout, password reset, and privilege changes immediately revoke existing JWT/refresh/WebSocket sessions.
+- [ ] Check step-up authentication flows (2FA / email verification gates) to ensure sensitive actions cannot be invoked directly with pre-step-up tokens.
+- [ ] Inspect OAuth `redirect_uri` and `state` handling for open-redirect or token leakage.
 
-## 🛡️ Phase 3: Bypass & Exploitation
-- [ ] Attempt encoding bypasses (Double URL, Base64, Hex).
-- [ ] Test for context-specific escapes (JavaScript strings, HTML attributes).
-- [ ] Validate impact (Can it lead to data theft? Account takeover?).
+## 3. Property-Level Authorization & Mass Assignment (`API3`)
+- [ ] Replay `GET` response properties (`role`, `is_admin`, `verified`, `balance`, `plan`) inside `POST`/`PATCH`/`PUT` JSON bodies.
+- [ ] Confirm strict schema decoding (`DisallowUnknownFields` / `additionalProperties: false`) rejects undocumented fields.
+
+## 4. Resource Consumption, Rate Limiting & Business Flows (`API4` / `API6`)
+- [ ] Verify `Idempotency-Key` enforcement and race-condition resilience (parallel HTTP/2 single-packet requests on checkout, coupon, or transfer routes).
+- [ ] Check pagination `limit`/`page_size` upper bounds, request body size caps, and GraphQL query depth/alias limits.
